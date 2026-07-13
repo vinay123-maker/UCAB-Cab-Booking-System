@@ -1,0 +1,13 @@
+body {
+    background: linear-gradient(135deg, #eef5ff, #dbeafe);
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .card,
+  .shadow {
+    border-radius: 18px;
+  }
+  
+  .btn {
+    border-radius: 10px;
+  }

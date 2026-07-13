@@ -1,0 +1,120 @@
+body{
+    background:#eef4ff;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Background */
+
+.form-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    padding:40px;
+}
+
+/* Card */
+
+.form-card{
+    width:100%;
+    max-width:500px;
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+/* Icon */
+
+.form-icon{
+    font-size:70px;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+/* Heading */
+
+.form-title{
+    text-align:center;
+    font-weight:700;
+    color:#2563eb;
+    margin-bottom:25px;
+}
+
+/* Inputs */
+
+.form-control,
+.form-select{
+
+    border-radius:15px;
+
+    padding:14px;
+
+    border:2px solid #dbeafe;
+
+    transition:.3s;
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 12px rgba(37,99,235,.3);
+
+}
+
+/* Labels */
+
+.form-label{
+    font-weight:600;
+}
+
+/* Buttons */
+
+.btn-gradient{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:13px;
+
+    background:linear-gradient(90deg,#2563eb,#06b6d4);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-gradient:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+/* Links */
+
+.form-link{
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
